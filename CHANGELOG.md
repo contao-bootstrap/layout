@@ -2,6 +2,24 @@
 Changelog
 =========
 
+Unreleased
+----------
+
+3.0.4 (2026-12-08)
+------------------
+
+[Full Changelog](https://github.com/contao-bootstrap/layout/compare/3.0.3...3.0.4)
+
+### Changed
+
+ - Support doctrine/dbal 4. The minimum version of doctrine/dbal 3 is 3.10.
+ - Require netzmacht/contao-toolkit ^4.0.
+
+### Fixed
+
+ - Conflict with terminal42/escargot 1.6.0, which requires the Composer plugin terminal42/contao-build-tools
+   and aborts the installation.
+
 3.0.3 (2026-08-31)
 ------------------
 
